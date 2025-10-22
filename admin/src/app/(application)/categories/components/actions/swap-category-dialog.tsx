@@ -76,10 +76,16 @@ const SwapOrderDialog = ({
       <DialogContent className="max-w-md w-full p-6">
         <DialogHeader>
           <DialogTitle>
-            <Typography variant="Bold_H4">Change Sort Order</Typography>
+            <Typography variant="Bold_H4" as="span">
+              Change Sort Order
+            </Typography>
           </DialogTitle>
           <DialogDescription>
-            <Typography variant="Regular_H6" className="text-muted-foreground">
+            <Typography
+              variant="Regular_H6"
+              className="text-muted-foreground"
+              as="span"
+            >
               Change the sort order for{" "}
               <span className="text-primary font-medium">{categoryName}</span>
             </Typography>

@@ -66,10 +66,16 @@ const DeleteCategoryDialog = ({
       <DialogContent className="max-w-lg w-full p-6">
         <DialogHeader>
           <DialogTitle>
-            <Typography variant="Bold_H4">Delete Category?</Typography>
+            <Typography variant="Bold_H4" as="span">
+              Delete Category?
+            </Typography>
           </DialogTitle>
           <DialogDescription>
-            <Typography variant="Regular_H6" className="text-muted-foreground">
+            <Typography
+              variant="Regular_H6"
+              className="text-muted-foreground"
+              as="span"
+            >
               Are you sure you want to delete{" "}
               <span className="text-primary font-medium">{categoryName}</span>?
               This action cannot be undone.
